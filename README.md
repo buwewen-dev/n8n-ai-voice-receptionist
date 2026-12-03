@@ -1,6 +1,6 @@
 # AI Voice Receptionist (free n8n template)
 
-![The AI Voice Receptionist running in n8n](assets/preview.gif)
+![The AI Voice Receptionist running in n8n](assets/demo.gif)
 
 The n8n brain behind an AI phone receptionist. Your voice platform (ElevenLabs, Vapi or Retell) talks to the caller. Whenever the agent needs to look something up or act, it calls this one webhook. n8n checks your Google Calendar, books the visit, takes a message, or logs the call, and answers with a sentence the agent can say.
 
