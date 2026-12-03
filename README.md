@@ -10,7 +10,7 @@ One workflow, any of the three voice platforms. No missed calls, no double booki
 - n8n side runs on free tiers: n8n and Google Workspace (Calendar, Sheets and Gmail)
 - Tested end to end with real calls and bookings
 
-**[Download the workflow (ai-voice-receptionist.json)](ai-voice-receptionist.json)** · [Watch the preview video](assets/preview.mp4)
+**[Download the workflow (ai-voice-receptionist.json)](ai-voice-receptionist.json)**
 
 ## The workflow
 
